@@ -132,21 +132,11 @@ H049 [Notificación de Empleo]
 
 H050 [Importar portafolios de trabajo] 
  
-
- 
-
 H051 [ Importar certificados ] 
 
-“Yo como usuario, quiero integrar datos a mi perfil sobre certificados que tengo con otras empresas.” 
 
-9. Interfaz y Experiencia de Usuario 
+# 9. Interfaz y Experiencia de Usuario 
 
 H052 [Usabilidad en dispositivos móviles] 
 
-"Yo como usuario, quiero que la plataforma sea accesible y fácil de usar en dispositivos móviles." 
-
- 
-
 H053 [Usabilidad en escritorio (web)] 
-
-" Yo como usuario, quiero que la plataforma sea accesible y fácil de usar en escritorio (web). 
