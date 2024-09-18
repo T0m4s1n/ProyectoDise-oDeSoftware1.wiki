@@ -1,4 +1,5 @@
-# Bienvenido! Esta es la wiki del proyecto nombrado "Linkedn´t"
+# Bienvenido! Esta es la wiki del proyecto nombrado 
+"Linkedn´t"
 
 Colaboradores:
 
