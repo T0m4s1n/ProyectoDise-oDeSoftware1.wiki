@@ -1,1 +1,1 @@
-a
+A continuación presentaremos los requisitos no funcionales que hemos identificado.
