@@ -1,6 +1,6 @@
 # Requisitos no funcionales:
 
-## l. Asegurar identidad (SEGURIDAD):
+## 1. Asegurar identidad (SEGURIDAD):
  sistema debe garantizar la identidad de los usuarios que ingresan a realizar operaciones en el sistema.
 
 ## 2. Confidencialidad de los datos (SEGURIDAD):
