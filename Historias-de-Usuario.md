@@ -1,142 +1,139 @@
 En esta pagina presentaremos las historias de usuario.
 
-1. Registro y Autenticación de Usuarios 
+# 1. Registro y Autenticación de Usuarios 
 
-H001 [Registro de usuarios – Correo]  
+## H001 [Registro de usuarios – Correo]  
 
 "Yo como usuario, quiero registrarme en la plataforma utilizando mi cuenta de correo electrónico." 
 
  
 
-H002 [Registro de usuarios – Redes Sociales] 
+## H002 [Registro de usuarios – Redes Sociales] 
 
 "Yo como usuario, quiero registrarme en la plataforma utilizando mis cuentas de redes sociales." 
 
  
 
-H003 [Inicio de sesión a través de email] 
+## H003 [Inicio de sesión a través de email] 
 
 “Yo como usuario, quiero poder iniciar sesión en la página. A través del email.” 
 
  
 
-H004 [Inicio de sesión a través de red social] 
+## H004 [Inicio de sesión a través de red social] 
 
 “Yo como usuario, quiero poder iniciar sesión en la página. A traves de red social” 
 
  
 
-H005 [Recuperación de contraseña] 
+## H005 [Recuperación de contraseña] 
 
 "Yo como usuario, quiero poder recuperar mi contraseña a traves de email en caso de olvidarla." 
 
  
 
-H006 [Autentificación de registro] 
+## H006 [Autentificación de registro] 
 
 “Yo como usuario quiero poder verificar mi registro a través de email.” 
 
  
 
-H007 [Autentificación de inicio de sesión] 
+## H007 [Autentificación de inicio de sesión] 
 
- 
+"Yo como usuario, quiero poder verificar mi inicio de sesión a través de email"
 
-"Yo como usuario quiero poder verificar mi inicio de sesión a través de email 
 
-H008 [Cancelar Registro] 
 
- 
+## H008 [Cancelar Registro] 
 
 “Yo como usuario quiero poder cancelar el formulario de registro en cualquier momento” 
 
  
 
-H009 [Cerrar Sesión] 
+## H009 [Cerrar Sesión] 
 
-“Yo como usuario quiero poder cerrar sesión en cualquier momento.  
+“Yo como usuario quiero poder cerrar sesión en cualquier momento. " 
 
- 
 
-2. Perfil de Usuario 
 
-H008 [Creación del perfil] 
+
+# 2. Perfil de Usuario 
+
+## H008 [Creación del perfil] 
 
 "Yo como usuario, quiero poder crear mi perfil profesional con mi información personal, laboral, acerca de mi educación, habilidades y certificaciones." 
 
  
 
-H009 [Edición de perfil] 
+## H009 [Edición de perfil] 
 
 "Yo como usuario, quiero poder editar mi perfil profesional con mi información personal, laboral, acerca de mi educación, habilidades y certificaciones." 
 
  
 
-H010 [Personalización de perfil] 
+## H010 [Personalización de perfil] 
 
 "Yo como usuario, quiero poder personalizar mi perfil con un banner, foto de perfil y descripción que yo desee." 
 
  
 
-H011 [Actualización de perfil] 
+## H011 [Actualización de perfil] 
 
 “Yo como usuario, quiero poder actualizar mi perfil en tiempo real.” 
  
 
-H012 [Eliminación de perfil] 
+## H012 [Eliminación de perfil] 
 
 “Yo como usuario, quiero poder eliminar mi pefil (sea de empresa o no)” 
 
  
 
-H013 [Confirmación de eliminación] 
+## H013 [Confirmación de eliminación] 
 
 “Yo como usuario, quiero poder confirmar la eliminacion de mi perfil por correo electronico” 
 
  
-
  
 
- 
-
-3. Conexiones y Red de Contactos 
+# 3. Conexiones y Red de Contactos 
 
  
-
-H014 [Enviar solicitudes de conexión] 
+## H014 [Enviar solicitudes de conexión] 
 
 "Yo como usuario, quiero poder enviar solicitudes de conexión.” 
 
  
 
-H015 [Recibir solicitudes de conexión] 
+## H015 [Recibir solicitudes de conexión] 
 
 "Yo como usuario, quiero poder recibir solicitudes de conexión.” 
 
  
 
-H016 [Aceptar solicitudes de conexión] 
+## H016 [Aceptar solicitudes de conexión] 
 
 "Yo como usuario, quiero poder aceptar las solicitudes de conexión.” 
  
 
-H017 [Rechazar solicitudes de conexión] 
+
+## H017 [Rechazar solicitudes de conexión] 
 
 "Yo como usuario, quiero poder rechazar las solicitudes de conexión.” 
 
  
 
-H018 [Gestionar solicitud de conexiones] 
+## H018 [Gestionar solicitud de conexiones] 
 
 "Yo como usuario, quiero poder gestionar mis conexiones." 
 
  
 
-H019 [Noticias relevantes de conexiones] 
+## H019 [Noticias relevantes de conexiones] 
 
 “Yo como usuario, quiero poder ver una sección de noticas relacionadas con mis conexiones en la plataforma. “ 
 
  
+
 
 4. Publicaciones y Contenido 
 
