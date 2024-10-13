@@ -1,2 +1,2 @@
 Link Miro UserStoryMapping : 
-[User Story Mapping](https://miro.com/welcomeonboard/aFdzSkFYUTBJSkZ4MFUwM1FUNkVXdVZmSXM3NDZLbFgwQm9ZV2gxamNRajNOdm1JVGlVUXE0ZzNZd2FRRnI2ZnwzNDU4NzY0NTk5NDA4NzA2Mzk5fDI=?share_link_id=621389850201})
+[User Story Mapping - Linked'nt](https://miro.com/welcomeonboard/aFdzSkFYUTBJSkZ4MFUwM1FUNkVXdVZmSXM3NDZLbFgwQm9ZV2gxamNRajNOdm1JVGlVUXE0ZzNZd2FRRnI2ZnwzNDU4NzY0NTk5NDA4NzA2Mzk5fDI=?share_link_id=621389850201})
