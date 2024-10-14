@@ -82,148 +82,136 @@ H019 [Gestionar solicitud de conexiones]
 
 # 4. Publicaciones y Contenido 
 
-H020 [Noticias relevantes de conexiones] 
-
-"Yo como usuario, quiero poder ver una sección de noticias relacionadas con mis conexiones en la plataforma para estar informado sobre su actividad."
-
-H021 [Crear publicaciones] 
+H020 [Crear publicaciones] 
 
 "Yo como usuario, quiero crear publicaciones de estado, artículos y contenido multimedia para compartir mis ideas y conocimientos." 
 
-H022 [Compartir contenido] 
+H021 [Compartir contenido] 
 
 "Yo como usuario, quiero poder compartir mi contenido de la aplicación en mis redes sociales para aumentar la visibilidad de mis publicaciones." 
 
-H023 [Compartir Perfil] 
+H022 [Compartir Perfil] 
 
 "Yo como usuario, quiero poder compartir mi perfil profesional en mis redes sociales para mostrar mis competencias y experiencia." 
 
-H024 [Interactuar con publicaciones] 
+H023 [Interactuar con publicaciones] 
 
 "Yo como usuario, quiero poder reaccionar a las publicaciones en la plataforma con un 'me gusta' para interactuar con el contenido que encuentro relevante." 
 
-H025 [Eliminar publicaciones] 
+H024 [Eliminar publicaciones] 
 
 "Yo como usuario, quiero poder eliminar mis publicaciones para gestionar el contenido que he creado." 
 
-H026 [Ocultar publicaciones] 
+H025 [Ocultar publicaciones] 
 
 "Yo como usuario, quiero marcar contenido que no me interesa como ‘No me interesa’ para mejorar mi experiencia de navegación." 
 
-H027 [Feed de Publicaciones] 
-
-"Yo como usuario, quiero ver una sección dedicada a publicaciones que podrían ser de mi interés para descubrir contenido relevante." 
-
-H028 [Personalización de mi FYP] 
-
-"Yo como usuario, quiero poder editar los temas de interés en la feed de FYP para recibir contenido personalizado." 
-
-H029 [Comentar en publicaciones] 
+H026 [Comentar en publicaciones] 
 
 "Yo como usuario, quiero poder comentar en las publicaciones para compartir mi opinión o ideas." 
 
-H030 [Eliminar comentarios] 
+H027 [Eliminar comentarios] 
 
 "Yo como usuario, quiero poder eliminar mis comentarios hechos en las publicaciones para rectificar o controlar lo que comparto." 
 
 # 5. Búsqueda y Exploración de Perfiles 
 
-H031 [Buscar Perfiles] 
+H028 [Buscar Perfiles] 
 
 "Yo como usuario, quiero poder buscar perfiles de otros profesionales, empresas u ofertas de trabajo para descubrir nuevas oportunidades." 
 
-H032 [Filtro de búsquedas] 
+H029 [Filtro de búsquedas] 
 
 "Yo como usuario, quiero poder filtrar las búsquedas en la plataforma por etiquetas como ubicación, industria, nivel de experiencia u ofertas de empleo para encontrar lo que necesito más rápido." 
 
-H033 [Filtrar ofertas de trabajo] 
+H030 [Filtrar ofertas de trabajo] 
 
 "Yo como usuario, quiero filtrar las ofertas de empleo según mis habilidades o experiencia para aplicar a las más adecuadas." 
 
-H034 [Ver detalles del perfil] 
+H031 [Ver detalles del perfil] 
 
 "Yo como usuario, quiero poder ver los detalles de un perfil dentro de la plataforma, ya sea de empresa o particular para evaluar posibles conexiones o postulaciones." 
 
 # 6. Oferta de Empleo 
 
-H035 [Publicación de ofertas de empleo] 
+H032 [Publicación de ofertas de empleo] 
 
 "Yo como usuario (empresa), quiero publicar ofertas de empleo para atraer a candidatos calificados." 
 
-H036 [Edición de ofertas de empleo] 
+H033 [Edición de ofertas de empleo] 
 
 "Yo como usuario (empresa), quiero poder editar las ofertas de empleo que he publicado para actualizar o corregir la información." 
 
-H037 [Eliminar ofertas de empleo] 
+H034 [Eliminar ofertas de empleo] 
 
 "Yo como usuario (empresa), quiero poder eliminar las ofertas de empleo que he publicado para retirar aquellas que ya no están disponibles." 
 
-H038 [Postulación de ofertas de empleo] 
+H035 [Postulación de ofertas de empleo] 
 
 "Yo como usuario, quiero poder postularme a ofertas de empleo publicadas por empresas para acceder a nuevas oportunidades laborales." 
 
-H039 [Gestión de postulaciones] 
+H036 [Gestión de postulaciones] 
 
 "Yo como usuario, quiero poder gestionar mis postulaciones (estado de la postulación) para seguir el progreso de mis solicitudes de empleo." 
 
-H040 [Ver postulados] 
+H037 [Ver postulados] 
 
 "Yo como usuario, quiero ver las postulaciones que he realizado para llevar un registro de mis aplicaciones." 
 
 # 7. Mensajería 
 
-H041 [Enviar mensajes] 
+H038 [Enviar mensajes] 
 
 "Yo como usuario, quiero enviar mensajes directos a mis conexiones para comunicarme de manera privada." 
 
-H042 [Enviar contenido] 
+H039 [Enviar contenido] 
 
 "Yo como usuario, quiero enviar contenido a mis conexiones como imágenes, videos y documentos para compartir información relevante." 
 
-H043 [Recibir contenido] 
+H040 [Recibir contenido] 
 
 "Yo como usuario, quiero recibir contenido de mis conexiones como imágenes, videos y documentos para acceder a la información que me comparten." 
 
-H044 [Eliminar mensajes] 
+H041 [Eliminar mensajes] 
 
 "Yo como usuario, quiero poder eliminar los mensajes directos enviados a mis conexiones para mantener la privacidad de mi comunicación." 
 
-H045 [Recibir mensajes] 
+H042 [Recibir mensajes] 
 
 "Yo como usuario, quiero recibir mensajes directos de mis conexiones para comunicarme de manera privada." 
 
-H046 [Editar mensajes] 
+H043 [Editar mensajes] 
 
 "Yo como usuario, quiero poder editar los mensajes que he enviado a mis conexiones para corregir errores o ajustar la información." 
 
 # 8. Notificaciones 
 
-H047 [Notificaciones de Conexión] 
+H044 [Notificaciones de Conexión] 
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevas solicitudes de conexión para estar al tanto de las oportunidades de ampliar mi red." 
 
-H048 [Notificación de Mensajes] 
+H045 [Notificación de Mensajes] 
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevos mensajes para responder a tiempo a mi comunicación." 
 
-H049 [Notificación de Actualizaciones] 
+H046 [Notificación de Actualizaciones] 
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevas solicitudes de actualizaciones para no perderme ninguna novedad." 
 
-H050 [Notificación de Empleo] 
+H047 [Notificación de Empleo] 
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre los empleos a los que he aplicado para seguir el progreso de mis aplicaciones." 
 
 # 9. Integración con Otras Plataformas 
 
-H051 [Importar portafolios de trabajo] 
+H048 [Importar portafolios de trabajo] 
 
 "Yo como usuario, quiero integrar mi perfil con servicios de terceros para importar datos de portafolios de trabajo para mantener mi perfil actualizado." 
 
-H052 [Importar certificados] 
+H049 [Importar certificados] 
 
 "Yo como usuario, quiero integrar datos a mi perfil sobre certificados que tengo con otras empresas para demostrar mis logros." 
 
-H053 [Exportar información] 
+H050 [Exportar información] 
 
 "Yo como usuario, quiero exportar los datos de mi perfil para poderlos compartir o usar en otra plataforma." 
