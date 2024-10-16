@@ -34,11 +34,11 @@
 ## 11. Consumo de Recursos (RENDIMIENTO):
  La aplicación debe optimizar el uso de tiempo para minimizar el consumo de recursos en el servidor y evitar caídas de rendimiento durante picos de carga.
 
-## 12. Portabilidad (PORTABILIDAD):
+## 12. Implementación de la plataforma (DESPLIEGUE):
  La plataforma debe ser fácilmente desplegable en diferentes proveedores de nube sin cambios significativos en la arquitectura de la aplicación.
 
 ## 13. Rendimiento del Backend (RENDIMIENTO):
  Debe ser capaz de responder rápido a cualquier tipo de petición y sin importar el peso de esta.
 
-## 14. Escalabilidad del Backend (ESCALABILIDAD):
+## 14. Cambios del Backend (MODIFICACIÓN):
  Debe ser capaz de soportar cualquier cambio que se haga a su estructura.
