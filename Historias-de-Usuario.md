@@ -80,7 +80,7 @@ H019 [Gestionar solicitud de conexiones]
 
 "Yo como usuario, quiero poder gestionar mis conexiones para organizar mejor mi red profesional."  
 
-# 4. Publicaciones y Contenido 
+# 4. Publicaciones 
 
 H020 [Crear publicaciones] 
 
