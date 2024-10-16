@@ -31,8 +31,8 @@
 ## 10. Manejo de Errores (USABILIDAD):
  La plataforma debe mostrar mensajes de error amigables y comprensibles al usuario, y registrar automáticamente los errores críticos en un sistema de monitoreo.
 
-## 11. Consumo de Recursos (EFICIENCIA):
- La aplicación debe optimizar el uso de memoria y CPU para minimizar el consumo de recursos en el servidor y evitar caídas de rendimiento durante picos de carga.
+## 11. Consumo de Recursos (RENDIMIENTO):
+ La aplicación debe optimizar el uso de tiempo para minimizar el consumo de recursos en el servidor y evitar caídas de rendimiento durante picos de carga.
 
 ## 12. Portabilidad (PORTABILIDAD):
  La plataforma debe ser fácilmente desplegable en diferentes proveedores de nube sin cambios significativos en la arquitectura de la aplicación.
