@@ -156,7 +156,7 @@ H036 [Postulación de ofertas de empleo]
 
 H037 [Gestión de postulaciones] 
 
-"Yo como usuario, quiero poder gestionar mis postulaciones (estado de la postulación) para seguir el progreso de mis solicitudes de empleo." 
+"Yo como usuario, quiero poder gestionar mis postulaciones para seguir el progreso de mis solicitudes de empleo." 
 
 H038 [Ver postulados] 
 
