@@ -10,4 +10,5 @@ Presentaremos nuestra primera versión del diagrama de clases y del diagrama de 
 
 # Diagrama de Componentes
 
-![Diagrama de Componentes](https://github.com/user-attachments/assets/495f6bc9-bea6-4652-b673-b0b090edd88b)
+![image](https://github.com/user-attachments/assets/adb45ba6-8977-4bed-b018-4a4e65574392)
+
