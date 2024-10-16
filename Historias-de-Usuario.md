@@ -134,84 +134,88 @@ H031 [Ver detalles del perfil]
 
 # 6. Oferta de Empleo 
 
-H032 [Publicación de ofertas de empleo] 
+H032 [Seleccionar postulante]
+
+"Yo como usuario (empresa), quiero seleccionar el mejor postulante para tener trabajadores calificados."
+
+H033 [Publicación de ofertas de empleo] 
 
 "Yo como usuario (empresa), quiero publicar ofertas de empleo para atraer a candidatos calificados." 
 
-H033 [Edición de ofertas de empleo] 
+H034 [Edición de ofertas de empleo] 
 
 "Yo como usuario (empresa), quiero poder editar las ofertas de empleo que he publicado para actualizar o corregir la información." 
 
-H034 [Eliminar ofertas de empleo] 
+H035 [Eliminar ofertas de empleo] 
 
 "Yo como usuario (empresa), quiero poder eliminar las ofertas de empleo que he publicado para retirar aquellas que ya no están disponibles." 
 
-H035 [Postulación de ofertas de empleo] 
+H036 [Postulación de ofertas de empleo] 
 
 "Yo como usuario, quiero poder postularme a ofertas de empleo publicadas por empresas para acceder a nuevas oportunidades laborales." 
 
-H036 [Gestión de postulaciones] 
+H037 [Gestión de postulaciones] 
 
 "Yo como usuario, quiero poder gestionar mis postulaciones (estado de la postulación) para seguir el progreso de mis solicitudes de empleo." 
 
-H037 [Ver postulados] 
+H038 [Ver postulados] 
 
 "Yo como usuario, quiero ver las postulaciones que he realizado para llevar un registro de mis aplicaciones." 
 
 # 7. Mensajería 
 
-H038 [Enviar mensajes] 
+H039 [Enviar mensajes] 
 
 "Yo como usuario, quiero enviar mensajes directos a mis conexiones para comunicarme de manera privada." 
 
-H039 [Enviar contenido] 
+H040 [Enviar contenido] 
 
 "Yo como usuario, quiero enviar contenido a mis conexiones como imágenes, videos y documentos para compartir información relevante." 
 
-H040 [Recibir contenido] 
+H041 [Recibir contenido] 
 
 "Yo como usuario, quiero recibir contenido de mis conexiones como imágenes, videos y documentos para acceder a la información que me comparten." 
 
-H041 [Eliminar mensajes] 
+H042 [Eliminar mensajes] 
 
 "Yo como usuario, quiero poder eliminar los mensajes directos enviados a mis conexiones para mantener la privacidad de mi comunicación." 
 
-H042 [Recibir mensajes] 
+H043 [Recibir mensajes] 
 
 "Yo como usuario, quiero recibir mensajes directos de mis conexiones para comunicarme de manera privada." 
 
-H043 [Editar mensajes] 
+H044 [Editar mensajes] 
 
 "Yo como usuario, quiero poder editar los mensajes que he enviado a mis conexiones para corregir errores o ajustar la información." 
 
 # 8. Notificaciones 
 
-H044 [Notificaciones de Conexión] 
+H045 [Notificaciones de Conexión] 
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevas solicitudes de conexión para estar al tanto de las oportunidades de ampliar mi red." 
 
-H045 [Notificación de Mensajes] 
+H046 [Notificación de Mensajes] 
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevos mensajes para responder a tiempo a mi comunicación." 
 
-H046 [Notificación de Actualizaciones] 
+H047 [Notificación de Actualizaciones] 
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevas solicitudes de actualizaciones para no perderme ninguna novedad." 
 
-H047 [Notificación de Empleo] 
+H048 [Notificación de Empleo] 
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre los empleos a los que he aplicado para seguir el progreso de mis aplicaciones." 
 
 # 9. Integración con Otras Plataformas 
 
-H048 [Importar portafolios de trabajo] 
+H049 [Importar portafolios de trabajo] 
 
 "Yo como usuario, quiero integrar mi perfil con servicios de terceros para importar datos de portafolios de trabajo para mantener mi perfil actualizado." 
 
-H049 [Importar certificados] 
+H050 [Importar certificados] 
 
 "Yo como usuario, quiero integrar datos a mi perfil sobre certificados que tengo con otras empresas para demostrar mis logros." 
 
-H050 [Exportar información] 
+H051 [Exportar información] 
 
 "Yo como usuario, quiero exportar los datos de mi perfil para poderlos compartir o usar en otra plataforma." 
