@@ -207,15 +207,11 @@ H048 [Notificación de Empleo]
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre los empleos a los que he aplicado para seguir el progreso de mis aplicaciones." 
 
 # 9. Integración con Otras Plataformas 
-
-H049 [Importar portafolios de trabajo] 
-
-"Yo como usuario, quiero integrar mi perfil con servicios de terceros para importar datos de portafolios de trabajo para mantener mi perfil actualizado." 
-
-H050 [Importar certificados] 
+ 
+H049 [Importar certificados] 
 
 "Yo como usuario, quiero integrar datos a mi perfil sobre certificados que tengo con otras empresas para demostrar mis logros." 
 
-H051 [Exportar información] 
+H050 [Exportar información] 
 
 "Yo como usuario, quiero exportar los datos de mi perfil para poderlos compartir o usar en otra plataforma." 
