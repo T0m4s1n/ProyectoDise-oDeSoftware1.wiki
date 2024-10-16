@@ -198,9 +198,9 @@ H046 [Notificación de Mensajes]
 
 "Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevos mensajes para responder a tiempo a mi comunicación." 
 
-H047 [Notificación de Actualizaciones] 
+H047 [Notificación de Publicaciones] 
 
-"Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevas solicitudes de actualizaciones para no perderme ninguna novedad." 
+"Yo como usuario, quiero poder recibir notificaciones en tiempo real sobre nuevas publicaciones para no perderme ninguna novedad." 
 
 H048 [Notificación de Empleo] 
 
