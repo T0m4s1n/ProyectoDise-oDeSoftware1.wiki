@@ -15,17 +15,17 @@
 ## 5. Tiempo de Respuesta (RENDIMIENTO):
  El sistema debe ser capaz de responder a las solicitudes de los usuarios en menos de 2 segundos.
 
-## 6. Mantenibilidad del Código (MANTENIBILIDAD):
+## 6. Mantenibilidad del Código (MODIFICABILIDAD):
  El código del sistema debe seguir principios de diseño limpio (Clean Code). Esto incluye pruebas unitarias y de integración automatizadas.
 
 
-## 7. Disponibilidad (CONFIABILIDAD) :
+## 7. Disponibilidad (CONFIABILIDAD):
  La plataforma debe estar disponible al menos el 100% del tiempo, con un tiempo de inactividad al año para mantenimiento.
 
 ## 8. Rendimiento de Base de Datos (RENDIMIENTO):
  La base de datos debe responder con rapidez a cualquier consulta hecha.
 
-## 9. Escalabilidad de la base de datos (ESCALABILIDAD:
+## 9. Escalabilidad de la base de datos (USABILIDAD):
  La base de datos debe manejar muchas consultas a la vez sin verse afectada.
 
 ## 10. Manejo de Errores (USABILIDAD):
