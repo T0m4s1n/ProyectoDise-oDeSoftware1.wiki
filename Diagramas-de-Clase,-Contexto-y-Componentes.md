@@ -6,7 +6,8 @@ Presentaremos nuestra primera versión del diagrama de clases y del diagrama de 
 
 # Diagrama de Contexto
 
-![Diagrama de Contexto](https://github.com/user-attachments/assets/9f6ce622-6b65-48f6-b181-15642ab2f9b7)
+![Diagrama de Contexto (1)](https://github.com/user-attachments/assets/9ea042ad-3221-470b-b709-915755333444)
+
 
 # Diagrama de Componentes
 
