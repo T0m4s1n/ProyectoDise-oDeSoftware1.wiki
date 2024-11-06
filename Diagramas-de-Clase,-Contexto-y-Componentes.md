@@ -2,7 +2,7 @@ Presentaremos nuestra primera versión del diagrama de clases y del diagrama de 
 
 
 # Diagrama de Clases
-![Diagrama de Clases v2](https://github.com/T0m4s1n/ProyectoDise-oDeSoftware1/blob/main/Diagrama%20de%20clases2.0.png)
+![Diagrama de Clases v2](https://github.com/T0m4s1n/ProyectoDise-oDeSoftware1/blob/main/diagramadeClases2.png)
 
 # Diagrama de Contexto
 
