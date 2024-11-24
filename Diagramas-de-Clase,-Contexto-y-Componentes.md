@@ -13,11 +13,10 @@ Presentaremos nuestra primera versión del diagrama de clases y del diagrama de 
 
 
 
-#Diagrama de despliegue
+# Diagrama de despliegue
 ![97abac86-7c35-462a-b55b-b019c7609ce7](https://github.com/user-attachments/assets/253e1733-7ce9-48c8-a32f-2ead4005c045)
 
 
-#Diagrama de desarrollo
-
+# Diagrama de desarrollo
 ![image] (https://github.com/T0m4s1n/ProyectoDise-oDeSoftware1/blob/main/desarrollodiagra.png)
 
