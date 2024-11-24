@@ -11,6 +11,12 @@ Presentaremos nuestra primera versión del diagrama de clases y del diagrama de 
 
 # Diagrama de Componentes
 
-
 ![image](https://github.com/user-attachments/assets/614a9c5d-e91a-46d0-9cb0-8d3d250c099e)
+
+#Diagrama de despliegue
+![image] (https://github.com/T0m4s1n/ProyectoDise-oDeSoftware1/blob/main/despliegue.png)
+
+#Diagrama de desarrollo
+
+![image] (https://github.com/T0m4s1n/ProyectoDise-oDeSoftware1/blob/main/desarrollodiagra.png)
 
