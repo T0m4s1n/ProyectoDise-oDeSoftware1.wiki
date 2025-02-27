@@ -2,7 +2,7 @@ A continuación presentaremos los requisitos funcionales que hemos identificado.
 
 # 1. Registro y Autenticación de Usuarios 
 
-H001 [Registro de usuarios – Correo]  
+H001 [Registro de usuarios – Correo]  [asdasd](https://github.com/T0m4s1n/ProyectoDise-oDeSoftware1/issues/1#issue-2884817393)
 
 H002 [Registro de usuarios – Redes Sociales] 
 
